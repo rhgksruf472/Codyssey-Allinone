@@ -1,0 +1,34 @@
+# 실패 원인 검증 — float 점수 vs 정확한 분수 점수 vs epsilon 유무 (공식 data.json)
+# 실행: python tests/tie_analysis.py
+# 환경: Windows 11, Python 3.12.10, 2026-11-27
+
+--- size_5_1 (expected X) ---
+  float 점수   : Cross 0.9 / X 0.8999999999999999 / 차이 1.110e-16
+  정확한 점수  : Cross 9/10 / X 9/10 / 수학적으로 동점
+  epsilon 없이 : Cross (FAIL)
+  epsilon 적용 : UNDECIDED (FAIL)
+--- size_5_2 (expected Cross) ---
+  float 점수   : Cross 8.9 / X 0.1 / 차이 8.800e+00
+  정확한 점수  : Cross 89/10 / X 1/10 / 동점 아님
+  epsilon 없이 : Cross (PASS)
+  epsilon 적용 : Cross (PASS)
+--- size_13_1 (expected X) ---
+  float 점수   : Cross 0.3 / X 14.700000000000008 / 차이 1.440e+01
+  정확한 점수  : Cross 3/10 / X 147/10 / 동점 아님
+  epsilon 없이 : X (PASS)
+  epsilon 적용 : X (PASS)
+--- size_13_2 (expected Cross) ---
+  float 점수   : Cross 7.499999999999997 / X 7.5 / 차이 2.665e-15
+  정확한 점수  : Cross 15/2 / X 15/2 / 수학적으로 동점
+  epsilon 없이 : X (FAIL)
+  epsilon 적용 : UNDECIDED (FAIL)
+--- size_25_1 (expected X) ---
+  float 점수   : Cross 4.9 / X 4.899999999999999 / 차이 1.776e-15
+  정확한 점수  : Cross 49/10 / X 49/10 / 수학적으로 동점
+  epsilon 없이 : Cross (FAIL)
+  epsilon 적용 : UNDECIDED (FAIL)
+--- size_25_2 (expected Cross) ---
+  float 점수   : Cross 52.9 / X 0.1 / 차이 5.280e+01
+  정확한 점수  : Cross 529/10 / X 1/10 / 동점 아님
+  epsilon 없이 : Cross (PASS)
+  epsilon 적용 : Cross (PASS)
