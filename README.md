@@ -9,6 +9,7 @@ Codyssey 올인원 과정에서 수행한 과제의 결과물을 모아두는 �
 | 미션 | 주제 | 상태 |
 |---|---|---|
 | [ALL1 Mission 01](ALL_Chapter-1/ALL1_mission-01/README.md) | 내 컴퓨터에 개발자용 '작업실' 꾸미기 (터미널 · Docker · Git) | 완료 |
+| [ALL1 Mission 02](ALL_Chapter-1/ALL1_mission-02/README.md) | 컴퓨터에게 명령 내리는 말(파이썬) 처음 배우기 (터미널 퀴즈 게임 · Git) | 진행 중 (제출물 완료, 학습 점검 중) |
 
 ## 폴더 구조
 

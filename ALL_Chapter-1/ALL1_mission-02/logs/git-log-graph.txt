@@ -1,0 +1,25 @@
+# git log --oneline --graph (quiz-game, 2026-11-13 최종)
+# git 2.54.0.windows.1
+
+* 3996b94 (HEAD -> main, origin/main, origin/HEAD) Docs: clone·pull 실습 기록을 README에 추가
+* 761c4ef Docs: README 작성 (개요, 주제 선정 이유, 실행 방법, 기능, 파일 구조, state.json 스키마)
+* f0a85c1 Chore: 실행 중 생기는 state.json을 .gitignore에 추가
+* 2b09381 Feat: state.json 저장·불러오기 구현 (파일 없음·손상 시 기본 퀴즈로 복구)
+* 0abca22 Feat: Quiz 객체와 딕셔너리 변환 메서드(to_dict, from_dict) 추가
+* 143b09a Refactor: QuizGame 클래스로 게임 로직 정리 (속성·메서드 분리)
+* 5fbf5cd Feat: 최고 점수 확인 기능 구현 (비교·갱신, 미플레이 처리)
+* 7c224ec Feat: 퀴즈 목록 기능 구현 (번호와 문제 출력, 빈 목록 처리)
+* 41d0074 Feat: 퀴즈 추가 기능 구현 (문제·선택지·정답 입력 검사)
+*   d5105d2 Merge: 퀴즈 풀기 기능 병합
+|\  
+| * 39f358e (feature/play-quiz) Feat: 퀴즈 풀기 기능 구현 (출제, 정답 확인, 점수 계산)
+|/  
+* a3b3062 Fix: main() 중복 호출 제거 (종료 후 메뉴가 다시 뜨는 문제 수정)
+* fbf4eea Feat: 영화 주제 기본 퀴즈 5개 데이터 작성
+* 850d9f0 Feat: Quiz 클래스 구현 (문제 출력, 정답 확인)
+* 3c02d9b Feat: 입력 검사 함수 read_int와 Ctrl+C/EOF 예외 처리 추가
+* fa1454b Feat: 메뉴 화면과 번호 선택 분기 구현
+* ddec06f Docs: .gitignore와 README 뼈대 내용 작성
+* 75b2d8d Docs: 프로젝트 초기 설정 (.gitignore, README 뼈대)
+
+# 커밋 수: 일반 17개 / 병합 1개 / 전체 18개

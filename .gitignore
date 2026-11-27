@@ -5,6 +5,9 @@ CLAUDE.md
 requirements-checklist.md
 QnA.md
 
+# ALL1 Mission 02 퀴즈 게임 - 별도 GitHub 저장소로 clone됨 (올인원 저장소에 중첩 포함 방지)
+ALL_Chapter-1/ALL1_mission-02/quiz-game*/
+
 # 비밀값/가상환경
 .env
 venv/
