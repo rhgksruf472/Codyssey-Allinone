@@ -17,11 +17,19 @@ Codyssey 올인원 과정에서 수행한 과제의 결과물을 모아두는 �
 |---|---|---|
 | [ALL3 Mission 01](ALL_Chapter-3/ALL3_mission-01/README.md) | AI가 계산하는 방식을 흉내 내는 작은 계산기 (Mini NPU Simulator · MAC 연산 · O(N²)) | 제출물 완료 |
 
+### 올인원 챕터 1
+
+| 미션 | 주제 | 상태 |
+|---|---|---|
+| [c1_1-1](올인원%20챕터1/c1_1-1/README.md) | 나를 소개하는 웹페이지 처음부터 만들기 (HTML · CSS · JavaScript · GitHub API · [배포 사이트](https://rhgksruf472.github.io/portfolio/)) | 진행 중 (제출물 완료, 학습 점검 중) |
+
 ## 폴더 구조
 
 ```
 Codyssey-Allinone/
 ├── README.md                  # 이 문서 (과제 목록 인덱스)
-└── ALL_Chapter-N/
-    └── ALLN_mission-NN/       # 미션별 폴더 (README.md, 과제 원문, 산출물, 로그)
+├── ALL_Chapter-N/
+│   └── ALLN_mission-NN/       # 미션별 폴더 (README.md, 과제 원문, 산출물, 로그)
+└── 올인원 챕터N/
+    └── cN_N-N/                # 미션별 폴더 (README.md, 과제 원문, 로그)
 ```
